@@ -222,3 +222,5 @@ reg delete "HKCU\Software\UpworkTools\PropertyEnrichmentBatchData" /f
 1. **Run a 5-row test first**: Open `mail addresses to process.csv` in Excel, copy the header + 5 rows to a new file `test_5.csv`, point the app at it, and run. Cost: ~$0.13. This verifies the API token works and the field paths return the right data.
 2. **Inspect the first-response JSON** that appears in the Log panel. Confirm beds/baths/value field paths match.
 3. **If output looks good**, point the app back at the real input files and run the full job (~$200, ~30 minutes).
+
+//....
