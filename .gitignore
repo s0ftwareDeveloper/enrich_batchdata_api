@@ -1,0 +1,90 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+wheels/
+share/python-wheels/
+MANIFEST
+pip-wheel-metadata/
+
+# ---------- PyInstaller ----------
+# Keep the .spec file in source control; ignore generated artifacts.
+*.manifest
+warn-*.txt
+xref-*.html
+
+# ---------- Nuitka ----------
+*.build/
+*.dist/
+*.onefile-build/
+*.bin
+
+# ---------- Built executables ----------
+*.exe
+
+# ---------- Project data (sensitive / runtime) ----------
+# Address lists and enriched outputs contain customer PII — never commit.
+*.csv
+!SAMPLES/*.csv
+
+# Local cache databases
+batchdata_cache.db
+batchdata_cache.db.*
+
+# Debug / API response captures
+first_response.json
+*.log
+
+# ---------- Secrets ----------
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# ---------- IDE / editor ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+.ropeproject
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---------- Testing / coverage ----------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
